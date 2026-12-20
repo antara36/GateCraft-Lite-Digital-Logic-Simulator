@@ -2,8 +2,6 @@
 
 Vanilla HTML, CSS and JavaScript logic simulator. The workspace is SVG rebuilt from state on every change. No libraries, no build step, no external requests.
 
-**Live demo:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
-
 ## Run
 Open `index.html` directly or use VS Code Live Server.
 
