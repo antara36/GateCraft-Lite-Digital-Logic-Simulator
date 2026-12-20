@@ -100,10 +100,10 @@ On screen, `render()` rebuilds the SVG from state, so the gate card, its pins, t
 
    ![Editor](screenshots/Editor.png)
 
-2. **Switch, wire and LED** (`screenshots/Image1.png`)
+2. **Switch, wire and LED** (`screenshots/image1.png`)
    The app with a switch, wire and LED connected. The LED is lit and the wire is green (HIGH).
 
-   ![Switch, wire and LED](screenshots/Image1.png)
+   ![Switch, wire and LED](screenshots/image1.png)
 
 3. **SR-Latch at tick 2** (`screenshots/SRLatch.png`)
    The SR-Latch preset after two Step presses. The header shows `TICK 2` and the Q output is lit.
@@ -119,6 +119,12 @@ On screen, `render()` rebuilds the SVG from state, so the gate card, its pins, t
    The browser DevTools Console with no errors after wiring, deleting, importing and exporting.
 
    ![Clean console](screenshots/Console.png)
+
+## Source code
+https://github.com/antara36/GateCraft-Lite-Digital-Logic-Simulator.git
+
+## Live Demo
+https://antara36.github.io/GateCraft-Lite-Digital-Logic-Simulator/
 
 ## Deploy
 Settings → Pages → Deploy from a branch → `main` → `/ (root)` → Save.
